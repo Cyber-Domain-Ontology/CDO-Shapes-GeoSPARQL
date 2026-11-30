@@ -21,7 +21,7 @@
 	schema:description """This is a [Shapes Constraint Language (SHACL)](https://www.w3.org/TR/shacl/) file that specifies constraints for RDF data. It can be used to test the conformance of data to the GeoSPARQL standard.
 	
 As of GeoSPARQL 1.1, this validator is not normative, only informative, however this is likely to be the basis of future, normative, validators."""@en ;
-	schema:license <http://purl.org/NET/rdflicense/:APACHE2.0> ;
+	schema:license <http://purl.org/NET/rdflicense/APACHE2.0> ;
 	schema:name "GeoSPARQL RDF Shapes Validator"@en ;
 	schema:publisher <https://defs.opengis.net/org/ogc> ;
 	.

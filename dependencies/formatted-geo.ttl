@@ -103,7 +103,7 @@
 	schema:dateIssued "2025-11-19"^^xsd:date ;
 	schema:dateModified "2021-10-27"^^xsd:date ;
 	schema:description "An RDF/OWL vocabulary for representing spatial information"@en ;
-	schema:license <http://purl.org/NET/rdflicense/:APACHE2.0> ;
+	schema:license <http://purl.org/NET/rdflicense/APACHE2.0> ;
 	schema:name "GeoSPARQL Ontology" ;
 	schema:publisher <https://defs.opengis.net/org/ogc> ;
 	.
